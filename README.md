@@ -1,12 +1,12 @@
 # AgenticOS PMO
 
-This is the planning system that ran an AI-built product like a real one. Every page of
+This is the planning system behind AgenticOS. Every page of
 [agenticos.sethsendom.com](https://agenticos.sethsendom.com) was written by AI coding agents
 pulling one kanban card at a time, directed by a product manager who writes no code by hand. The
 cards, the estimates, the budgets and the accept-or-reject calls all live in this repo.
 
-**150+ closed one-hour sprints · 275+ stories · 38 epics · 7 milestones.**
-Counts as of September 2026; the live receipt at
+**158 closed one-hour sprints · 281 stories shipped · 40 epics · 8 milestones.**
+Counts as of 3 December 2026; the live receipt at
 [/how-it-was-built](https://agenticos.sethsendom.com/how-it-was-built) is the version that stays
 current.
 
@@ -14,7 +14,7 @@ current.
 
 ## What it is
 
-An Obsidian vault, nothing more exotic than that. Markdown is the source of truth: one file per
+An Obsidian vault. Markdown is the source of truth: one file per
 story with structured front-matter, a five-column board, an epic and milestone tree, a file per
 sprint, and a research ledger. Obsidian only renders those files. A Claude Code session reads and
 writes the same ones, and a single JSON export feeds the public dashboard, which is how the site
@@ -45,8 +45,6 @@ Four results from the ledger, including the ones that went against the tools doi
   has been rebuilt three times from those misses.
 
 ![The research tracker: plain-language findings with adopted, rejected and watching labels](assets/research-tracker.png)
-
-![The public dashboard this workspace drives: tokens, projects, skills, agents and work share](assets/home-dashboard.png)
 
 ## See it running
 
