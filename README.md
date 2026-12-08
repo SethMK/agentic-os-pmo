@@ -5,12 +5,12 @@ This is the planning system behind AgenticOS. Every page of
 pulling one kanban card at a time, directed by a product manager who writes no code by hand. The
 cards, the estimates, the budgets and the accept-or-reject calls all live in this repo.
 
-**158 closed one-hour sprints · 281 stories shipped · 40 epics · 8 milestones.**
-Counts as of 3 December 2026; the live receipt at
+**160+ closed one-hour sprints · 300+ stories shipped · 40+ epics · 7 milestones.**
+Counts as of December 2026; the live receipt at
 [/how-it-was-built](https://agenticos.sethsendom.com/how-it-was-built) is the version that stays
 current.
 
-![The build receipt on the live site: stories total and shipped, epics complete, tokens burned](assets/how-it-was-built-hero.png)
+![The build receipt on the live site: problem and solution, then stories total and shipped, epics complete and active, tokens burned](assets/how-it-was-built-hero.png)
 
 ## What it is
 
@@ -49,7 +49,9 @@ Four results from the ledger, including the ones that went against the tools doi
 ## See it running
 
 - [The dashboard](https://agenticos.sethsendom.com) and
-  [how it was built](https://agenticos.sethsendom.com/how-it-was-built).
+  [how it was built](https://agenticos.sethsendom.com/how-it-was-built), both in the current
+  design; the original terminal version of the receipt is kept at
+  [/v1/how-it-was-built](https://agenticos.sethsendom.com/v1/how-it-was-built).
 - The research pages:
   [tracker](https://agenticos.sethsendom.com/research/tracker),
   [explorer](https://agenticos.sethsendom.com/research/explorer),
